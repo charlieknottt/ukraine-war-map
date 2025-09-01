@@ -1,0 +1,297 @@
+import { ConflictData } from '@/types';
+
+export const conflictData: ConflictData = {
+  locations: [
+    {
+      id: 1,
+      name: "Kyiv",
+      lat: 50.4501,
+      lng: 30.5234,
+      type: "ukrainian",
+      status: "Ukrainian Capital",
+      description: "Capital of Ukraine, successfully defended against Russian assault in early 2022.",
+      lastUpdated: "2024-01-15",
+      image: "/images/kyiv.jpg",
+      casualties: "~2,500 military, ~1,200 civilian",
+      size: "major",
+      locationIcon: "city"
+    },
+    {
+      id: 2,
+      name: "Kharkiv",
+      lat: 49.9935,
+      lng: 36.2304,
+      type: "ukrainian",
+      status: "Ukrainian Controlled",
+      description: "Ukraine's second-largest city, liberated after Russian occupation attempts.",
+      lastUpdated: "2024-01-15",
+      image: "/images/kharkiv.jpg",
+      casualties: "~1,800 military, ~900 civilian",
+      size: "major",
+      locationIcon: "city"
+    },
+    {
+      id: 3,
+      name: "Mariupol",
+      lat: 47.0971,
+      lng: 37.5407,
+      type: "russian",
+      status: "Russian Controlled",
+      description: "Strategic port city captured by Russian forces after siege of Azovstal steel plant.",
+      lastUpdated: "2024-01-15",
+      image: "/images/mariupol.jpg",
+      casualties: "~3,200 military, ~25,000 civilian",
+      size: "medium",
+      locationIcon: "city"
+    },
+    {
+      id: 4,
+      name: "Bakhmut",
+      lat: 48.5960,
+      lng: 38.0018,
+      type: "contested",
+      status: "Contested Area",
+      description: "Heavily contested city with ongoing fighting and frequent control changes.",
+      lastUpdated: "2024-01-15",
+      image: "/images/bakhmut.jpg",
+      casualties: "~5,500 military, ~800 civilian",
+      size: "small",
+      locationIcon: "city"
+    },
+    {
+      id: 5,
+      name: "Zaporizhzhia",
+      lat: 47.8388,
+      lng: 35.1396,
+      type: "ukrainian",
+      status: "Ukrainian Controlled",
+      description: "Major industrial city under Ukrainian control, near front lines.",
+      lastUpdated: "2024-01-15",
+      image: "/images/zaporizhzhia.jpg",
+      casualties: "~1,100 military, ~650 civilian",
+      size: "major",
+      locationIcon: "city"
+    },
+    {
+      id: 6,
+      name: "Donetsk",
+      lat: 48.0159,
+      lng: 37.8034,
+      type: "russian",
+      status: "Russian Controlled",
+      description: "Regional center under Russian/separatist control since 2014.",
+      lastUpdated: "2024-01-15",
+      image: "/images/donetsk.jpg",
+      casualties: "~2,800 military, ~4,200 civilian",
+      size: "major",
+      locationIcon: "city"
+    },
+    {
+      id: 7,
+      name: "Luhansk",
+      lat: 48.5740,
+      lng: 39.3078,
+      type: "russian",
+      status: "Russian Controlled",
+      description: "Regional center under Russian/separatist control since 2014.",
+      lastUpdated: "2024-01-15",
+      image: "/images/luhansk.jpg",
+      casualties: "~1,900 military, ~2,100 civilian",
+      size: "major",
+      locationIcon: "city"
+    },
+    {
+      id: 8,
+      name: "Dnipro",
+      lat: 48.4647,
+      lng: 35.0462,
+      type: "ukrainian",
+      status: "Ukrainian Controlled",
+      description: "Major industrial and population center.",
+      lastUpdated: "2024-01-15",
+      image: "/images/dnipro.jpg",
+      casualties: "~800 military, ~400 civilian",
+      size: "major",
+      locationIcon: "city"
+    },
+    {
+      id: 9,
+      name: "Mykolaiv",
+      lat: 46.9659,
+      lng: 31.9974,
+      type: "ukrainian",
+      status: "Ukrainian Controlled",
+      description: "Major port city successfully defended.",
+      lastUpdated: "2024-01-15",
+      image: "/images/mykolaiv.jpg",
+      casualties: "~1,500 military, ~800 civilian",
+      size: "major",
+      locationIcon: "city"
+    },
+    {
+      id: 10,
+      name: "Kherson",
+      lat: 46.6354,
+      lng: 32.6169,
+      type: "ukrainian",
+      status: "Ukrainian Controlled",
+      description: "Liberated by Ukrainian forces in November 2022 counteroffensive.",
+      lastUpdated: "2024-01-15",
+      image: "/images/kherson.jpg",
+      casualties: "~2,200 military, ~1,400 civilian",
+      size: "medium",
+      locationIcon: "city"
+    },
+    {
+      id: 11,
+      name: "Chernihiv",
+      lat: 51.4982,
+      lng: 31.2893,
+      type: "ukrainian",
+      status: "Ukrainian Controlled",
+      description: "Historic city that withstood Russian siege.",
+      lastUpdated: "2024-01-15",
+      image: "/images/chernihiv.jpg",
+      casualties: "~900 military, ~600 civilian",
+      size: "medium",
+      locationIcon: "city"
+    },
+    {
+      id: 12,
+      name: "Poltava",
+      lat: 49.5937,
+      lng: 34.5407,
+      type: "ukrainian",
+      status: "Ukrainian Controlled",
+      description: "Regional center away from front lines.",
+      lastUpdated: "2024-01-15",
+      image: "/images/poltava.jpg",
+      casualties: "~100 military, ~80 civilian",
+      size: "medium",
+      locationIcon: "city"
+    },
+    {
+      id: 13,
+      name: "Pokrovsk",
+      lat: 48.2817,
+      lng: 37.1783,
+      type: "ukrainian",
+      status: "Ukrainian Controlled",
+      description: "Strategic logistics hub under pressure from Russian advances.",
+      lastUpdated: "2024-01-15",
+      image: "/images/pokrovsk.jpg",
+      casualties: "~800 military, ~200 civilian",
+      size: "small",
+      locationIcon: "city"
+    },
+    {
+      id: 14,
+      name: "Avdiivka",
+      lat: 48.1374,
+      lng: 37.7544,
+      type: "contested",
+      status: "Contested Area",
+      description: "Strategic town near Donetsk with ongoing intense fighting.",
+      lastUpdated: "2024-01-15",
+      image: "/images/avdiivka.jpg",
+      casualties: "~3,800 military, ~600 civilian",
+      size: "small",
+      locationIcon: "city"
+    },
+    {
+      id: 15,
+      name: "Kyiv Boryspil Airport",
+      lat: 50.3450,
+      lng: 30.8947,
+      type: "ukrainian",
+      status: "Ukrainian Controlled",
+      description: "Main international airport serving Kyiv.",
+      lastUpdated: "2024-01-15",
+      image: "/images/boryspil-airport.jpg",
+      casualties: "~50 military, ~10 civilian",
+      size: "major",
+      locationIcon: "airport"
+    },
+    {
+      id: 16,
+      name: "Kharkiv Airport",
+      lat: 49.9249,
+      lng: 36.2900,
+      type: "ukrainian",
+      status: "Ukrainian Controlled",
+      description: "Regional airport heavily damaged in conflict.",
+      lastUpdated: "2024-01-15",
+      image: "/images/kharkiv-airport.jpg",
+      casualties: "~30 military, ~5 civilian",
+      size: "medium",
+      locationIcon: "airport"
+    },
+    {
+      id: 17,
+      name: "Donetsk Airport",
+      lat: 48.0738,
+      lng: 37.7396,
+      type: "russian",
+      status: "Russian Controlled",
+      description: "Airport destroyed and under Russian control.",
+      lastUpdated: "2024-01-15",
+      image: "/images/donetsk-airport.jpg",
+      casualties: "~200 military, ~50 civilian",
+      size: "medium",
+      locationIcon: "airport"
+    },
+    {
+      id: 18,
+      name: "Simferopol Airport",
+      lat: 45.0522,
+      lng: 33.9751,
+      type: "russian",
+      status: "Russian Occupied",
+      description: "Main airport in occupied Crimea.",
+      lastUpdated: "2024-01-15",
+      image: "/images/simferopol-airport.jpg",
+      casualties: "~10 military, ~2 civilian",
+      size: "major",
+      locationIcon: "airport"
+    }
+  ],
+  
+  controlledRegions: {
+    russian: [],
+    ukrainian: [],
+    contested: []
+  },
+
+  battleLines: [],
+
+  movements: [
+    {
+      from: [47.5, 35.0],
+      to: [47.3, 35.2],
+      type: "ukrainian",
+      description: "Ukrainian counteroffensive in Zaporizhzhia",
+      strength: "high"
+    },
+    {
+      from: [48.8, 37.5],
+      to: [49.0, 37.3],
+      type: "ukrainian",
+      description: "Ukrainian operations near Kupyansk",
+      strength: "medium"
+    },
+    {
+      from: [47.0, 37.0],
+      to: [47.2, 36.8],
+      type: "russian",
+      description: "Russian push from Mariupol sector",
+      strength: "low"
+    },
+    {
+      from: [48.6, 38.0],
+      to: [48.4, 38.2],
+      type: "contested",
+      description: "Contested movements around Bakhmut",
+      strength: "high"
+    }
+  ]
+};
