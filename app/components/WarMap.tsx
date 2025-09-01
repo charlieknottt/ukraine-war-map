@@ -109,9 +109,7 @@ export default function WarMap({ data, onLocationSelect }: MapProps) {
                 color: '#333333',
                 weight: 2,
                 opacity: 0.8,
-                dashArray: '8, 8',
-                lineCap: 'round',
-                lineJoin: 'round'
+                dashArray: '8, 8'
               }
             }
             return { color: '#333333', weight: 2, opacity: 0.8 }
