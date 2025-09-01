@@ -1,19 +1,21 @@
 # Ukraine War Map - Interactive Conflict Tracker
 
+LIVE DEMO: https://ukraine-war-map.vercel.app/
+
 A modern, scalable Next.js application for tracking and visualizing the conflict in Ukraine with interactive maps, real-time data, and detailed location information.
 
 ## Features
 
-- 🗺️ **Interactive Map**: High-resolution satellite imagery with Leaflet.js
-- 📍 **Location Tracking**: 20+ conflict zones with detailed information
-- 🎯 **Control Visualization**: Clear territorial control indicators
-- 📱 **Responsive Design**: Works on desktop, tablet, and mobile
-- ⚡ **Real-time Updates**: Dynamic data updates and filtering
-- 🎨 **Modern UI**: Built with Tailwind CSS and Next.js 14
-- 🔧 **TypeScript**: Full type safety and better development experience
-- 📊 **Statistics**: Quick stats and data analytics
-- 🖼️ **Photo Gallery**: Location images and detailed modals
-- 🔄 **Movement Tracking**: Military movement arrows and indicators
+-  **Interactive Map**: High-resolution satellite imagery with Leaflet.js
+-  **Location Tracking**: 20+ conflict zones with detailed information
+-  **Control Visualization**: Clear territorial control indicators
+-  **Responsive Design**: Works on desktop, tablet, and mobile
+-  **Real-time Updates**: Dynamic data updates and filtering
+-  **Modern UI**: Built with Tailwind CSS and Next.js 14
+-  **TypeScript**: Full type safety and better development experience
+-  **Statistics**: Quick stats and data analytics
+-  **Photo Gallery**: Location images and detailed modals
+-  **Movement Tracking**: Military movement arrows and indicators
 
 ## Technology Stack
 
